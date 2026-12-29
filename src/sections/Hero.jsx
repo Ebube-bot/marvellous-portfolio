@@ -43,9 +43,7 @@ function Hero() {
                 View My Projects
               </a>
 
-              <a
-                href="/resume.pdf"
-                download
+                <a href={`${import.meta.env.BASE_URL}resume.pdf`} download
                 className="px-7 py-3 rounded-lg border-2 border-blue-600 text-blue-700 font-semibold hover:bg-blue-600 hover:text-white transition"
               >
                 Download Resume
