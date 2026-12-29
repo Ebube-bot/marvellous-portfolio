@@ -65,29 +65,28 @@ function Contact() {
         </div>
 
         <FadeIn>
-          <div className="text-center mt-14">
-            <h3 className="text-xl font-semibold mb-5">
-              Connect With Me
-            </h3>
+  <div className="text-center mt-14">
+    <h3 className="text-xl font-semibold mb-5">
+      Connect With Me
+    </h3>
 
-            <div className="flex justify-center gap-8">
+    <div className="flex justify-center gap-8">
+      <a
+        href="https://www.linkedin.com/in/ohaka-stephanie-861940280/"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="LinkedIn"
+        className="text-3xl text-gray-300 hover:text-blue-400 transition"
+      >
+        <FaLinkedin />
+      </a>
+    </div>
+  </div>
+</FadeIn>
 
-              <a
-                href="www.linkedin.com/in/ohaka-stephanie-861940280"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="LinkedIn"
-                className="text-3xl text-gray-300 hover:text-blue-400 transition"
-              >
-                <FaLinkedin />
-              </a>
-            </div>
-          </div>
-        </FadeIn>
-
-        <div className="border-t border-gray-700 mt-16 pt-6 text-center text-gray-400 text-sm">
-          © {new Date().getFullYear()} Maduagum Marvellous Ebubechi. All rights reserved.
-        </div>
+<div className="border-t border-gray-700 mt-16 pt-6 text-center text-gray-400 text-sm">
+  © {new Date().getFullYear()} Maduagum Marvellous Ebubechi. All rights reserved.
+</div>
 
       </div>
     </section>
